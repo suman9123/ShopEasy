@@ -4,7 +4,7 @@ import Layout from "./components/Layout";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Home from "./pages/home";
-import Product from "./pages/product";
+import Product from "./pages/Product";
 
 
 
